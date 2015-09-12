@@ -25,6 +25,7 @@ This document provides information about the `json` file that stores all databas
       }
     }
   ]
-}```
+}
+```
 
 
