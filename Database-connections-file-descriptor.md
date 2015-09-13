@@ -12,7 +12,7 @@ This document provides information about the `json` file that stores all databas
       "client": "mysql",
       "host": "10.3.4.1",
       "port": 3306,
-      "unix": "/path/to/mysql.sock",
+      "socketPath": "/path/to/mysql.sock",
       "database": "my_db",
       "user": "my_user",
       "password": "my_password",
