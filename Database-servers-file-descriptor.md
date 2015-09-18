@@ -1,12 +1,12 @@
-# Database connections file descriptor
+# Database servers file descriptor
 
-This document provides information about the `json` file that stores all database connections settings defined by the user. The file described here will stored in the user's home directory `~/.sqlectron.json`.
+This document provides information about the `json` file that stores all database servers settings defined by the user. The file described here will stored in the user's home directory `~/.sqlectron.json`.
 
 ## Structure (sample)
 
 ```json
 {
-  "connections": [
+  "servers": [
     {
       "name": "my mysql db",
       "client": "mysql",
