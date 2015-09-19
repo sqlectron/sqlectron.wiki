@@ -6,31 +6,6 @@ This document provides information about the `json` file that stores all databas
 
 ```json
 {
-  "servers": [
-    {
-      "name": "my mysql db",
-      "client": "mysql",
-      "host": "10.3.4.1",
-      "port": 3306,
-      "socketPath": "/path/to/mysql.sock",
-      "database": "my_db",
-      "user": "my_user",
-      "password": "my_password",
-      "ssh": {
-        "host": "my_db.mysqlhost.com",
-        "port": 22,
-        "user": "root",
-        "password": "ASfds123",
-        "privateKey": "/Users/name/.ssh/id_rsa"
-      }
-    }
-  ]
-}
-```
-
-## json schema
-```json
-{
   "id": "http://some.site.somewhere/entry-schema#",
   "$schema": "http://json-schema.org/draft-04/schema#",
   "description": "schema for an fstab entry",
@@ -44,7 +19,7 @@ This document provides information about the `json` file that stores all databas
         "type": "object",
         "oneOf": [
           { "$ref": "#/definitions/host" },
-          { "$ref": "#/definitions/socketPath" },
+          { "$ref": "#/definitions/socketPath" }
         ]
       }
     }
@@ -59,7 +34,7 @@ This document provides information about the `json` file that stores all databas
         "database": { "type": "string" },
         "user": { "type": "string" },
         "password": { "type": "string" },
-        "ssh": { 
+        "ssh": {
           "type": "object",
           "oneOf": [
             { "$ref": "#/definitions/sshPassword" },
@@ -78,7 +53,7 @@ This document provides information about the `json` file that stores all databas
         "database": { "type": "string" },
         "user": { "type": "string" },
         "password": { "type": "string" },
-        "ssh": { 
+        "ssh": {
           "type": "object",
           "oneOf": [
             { "$ref": "#/definitions/sshPassword" },
