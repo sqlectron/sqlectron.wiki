@@ -30,6 +30,6 @@
 | Windows/Linux                  | Mac                            | Action                         |
 |:-------------------------------|:-------------------------------|:-------------------------------|
 | Ctrl-L | Command-L | Select Current Line |
-| Ctrl-Backspace | Command-Backspace | Complete word |
+| Ctrl-Backspace | Ctrl-Backspace | Complete word |
 
 Checkout on [Ace documentation page](https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts) the list of all available keyboard shortcuts.
