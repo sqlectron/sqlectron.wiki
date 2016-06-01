@@ -15,6 +15,13 @@
 | | <kbd>Command</kbd>-<kbd>M</kbd> | Minimize Window |
 | | <kbd>Command</kbd>-<kbd>Shift</kbd>-<kbd>W</kbd> | Close Window |
 
+## Find
+
+| Windows/Linux                  | Mac                            | Action                         |
+|:-------------------------------|:-------------------------------|:-------------------------------|
+| <kbd>Shift</kbd>-<kbd>Ctrl</kbd>-<kbd>9</kbd> | <kbd>Shift</kbd>-<kbd>Command</kbd>-<kbd>9</kbd> | Search Databases |
+| <kbd>Ctrl</kbd>-<kbd>9</kbd> | <kbd>Command</kbd>-<kbd>9</kbd> | Search Database Objects |
+
 ## Query
 
 | Windows/Linux                  | Mac                            | Action                         |
@@ -23,6 +30,7 @@
 | <kbd>Ctrl</kbd>-<kbd>W</kbd> | <kbd>Command</kbd>-<kbd>W</kbd> | Close Tab |
 | <kbd>Ctrl</kbd>-<kbd>S</kbd> | <kbd>Command</kbd>-<kbd>S</kbd> | Save Query |
 | <kbd>Ctrl</kbd>-<kbd>Enter</kbd> | <kbd>Command</kbd>-<kbd>Enter</kbd> | Execute Query |
+| <kbd>Shift</kbd>-<kbd>Ctrl</kbd>-<kbd>0</kbd> | <kbd>Shift</kbd>-<kbd>Command</kbd>-<kbd>0</kbd> | Focus Query Editor |
 
 
 ## Query Editor
