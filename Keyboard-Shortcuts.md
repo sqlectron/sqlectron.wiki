@@ -2,34 +2,34 @@
 
 | Windows/Linux                  | Mac                            | Action                         |
 |:-------------------------------|:-------------------------------|:-------------------------------|
-| Ctrl-Q | Command-Q | Quit application |
-| Ctrl-N | Command-N | New Window |
-| Ctrl-Z | Command-Z | Undo |
-| Shift-Ctrl-Z | Shift-Command-Z | Undo |
-| Ctrl-X | Command-X | Cut |
-| Ctrl-C | Command-C | Copy |
-| Ctrl-V | Command-V | Paste |
-| Ctrl-A | Command-A | Select All |
-| Ctrl-R | Command-R | Reload Application |
-| Ctrl-R | Alt-Command-I | Toggle DevTools |
-| | Command-M | Minimize Window |
-| | Command-Shift-W | Close Window |
+| <kbd>Ctrl</kbd>-<kbd>Q</kbd> | <kbd>Command</kbd>-<kbd>Q</kbd> | Quit application |
+| <kbd>Ctrl</kbd>-<kbd>N</kbd> | <kbd>Command</kbd>-<kbd>N</kbd> | New Window |
+| <kbd>Ctrl</kbd>-<kbd>Z</kbd> | <kbd>Command</kbd>-<kbd>Z</kbd> | Undo |
+| <kbd>Shift</kbd>-<kbd>Ctrl</kbd>-<kbd>Z</kbd> | <kbd>Shift</kbd>-<kbd>Command</kbd>-<kbd>Z</kbd> | Undo |
+| <kbd>Ctrl</kbd>-<kbd>X</kbd> | <kbd>Command</kbd>-<kbd>X</kbd> | Cut |
+| <kbd>Ctrl</kbd>-<kbd>C</kbd> | <kbd>Command</kbd>-<kbd>C</kbd> | Copy |
+| <kbd>Ctrl</kbd>-<kbd>V</kbd> | <kbd>Command</kbd>-<kbd>V</kbd> | Paste |
+| <kbd>Ctrl</kbd>-<kbd>A</kbd> | <kbd>Command</kbd>-<kbd>A</kbd> | Select All |
+| <kbd>Ctrl</kbd>-<kbd>R</kbd> | <kbd>Command</kbd>-<kbd>R</kbd> | Reload Application |
+| <kbd>Ctrl</kbd>-<kbd>R</kbd> | <kbd>Alt</kbd>-<kbd>Command</kbd>-<kbd>I</kbd> | Toggle DevTools |
+| | <kbd>Command</kbd>-<kbd>M</kbd> | Minimize Window |
+| | <kbd>Command</kbd>-<kbd>Shift</kbd>-<kbd>W</kbd> | Close Window |
 
 ## Query
 
 | Windows/Linux                  | Mac                            | Action                         |
 |:-------------------------------|:-------------------------------|:-------------------------------|
-| Ctrl-T | Command-T | New Tab |
-| Ctrl-W | Command-W | Close Tab |
-| Ctrl-S | Command-S | Save Query |
-| Ctrl-Enter | Command-Enter | Execute Query |
+| <kbd>Ctrl</kbd>-<kbd>T</kbd> | <kbd>Command</kbd>-<kbd>T</kbd> | New Tab |
+| <kbd>Ctrl</kbd>-<kbd>W</kbd> | <kbd>Command</kbd>-<kbd>W</kbd> | Close Tab |
+| <kbd>Ctrl</kbd>-<kbd>S</kbd> | <kbd>Command</kbd>-<kbd>S</kbd> | Save Query |
+| <kbd>Ctrl</kbd>-<kbd>Enter</kbd> | <kbd>Command</kbd>-<kbd>Enter</kbd> | Execute Query |
 
 
 ## Query Editor
 
 | Windows/Linux                  | Mac                            | Action                         |
 |:-------------------------------|:-------------------------------|:-------------------------------|
-| Ctrl-L | Command-L | Select Current Line |
-| Ctrl-Backspace | Ctrl-Backspace | Complete word |
+| <kbd>Ctrl</kbd>-<kbd>L</kbd> | <kbd>Command</kbd>-<kbd>L</kbd> | Select Current Line |
+| <kbd>Ctrl</kbd>-<kbd>Backspace</kbd> | <kbd>Ctrl</kbd>-<kbd>Backspace</kbd> | Complete word |
 
 Checkout on [Ace documentation page](https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts) the list of all available keyboard shortcuts.
