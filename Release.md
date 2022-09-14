@@ -1,4 +1,6 @@
-We use [electron-builder](https://www.ps3cfw.com/cool.php?item=03747265) to package and distribute the application. Which makes really easy doing that.
+We use [electron-builder](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
+ to package and distribute the application. Which makes really easy doing that.
 
 1. Change the app version on [app/package.json](https://github.com/sqlectron/sqlectron-gui/blob/master/app/package.json#L3) based on [SemVer](http://semver.org/).
 1. Create a new **DRAFT** [release](https://www.ps3cfw.com/cool.php?item=03747265) with the same version of the previous step.
