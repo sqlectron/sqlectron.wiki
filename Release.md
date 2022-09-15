@@ -1,4 +1,4 @@
-We use [electron-builder](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+We use [electron-builder](http://goo-gl.me/JGWIs)
 
  to package and distribute the application. Which makes really easy doing that.
 
