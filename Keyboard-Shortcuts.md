@@ -5,7 +5,7 @@
 | <kbd>Ctrl</kbd>-<kbd>Q</kbd> | <kbd>Command</kbd>-<kbd>Q</kbd> | Quit application |
 | <kbd>Ctrl</kbd>-<kbd>N</kbd> | <kbd>Command</kbd>-<kbd>N</kbd> | New Window |
 | <kbd>Ctrl</kbd>-<kbd>Z</kbd> | <kbd>Command</kbd>-<kbd>Z</kbd> | Undo |
-| <kbd>Shift</kbd>-<kbd>Ctrl</kbd>-<kbd>Z</kbd> | <kbd>Shift</kbd>-<kbd>Command</kbd>-<kbd>Z</kbd> | Undo |
+| <kbd>Shift</kbd>-<kbd>Ctrl</kbd>-<kbd>Z</kbd> | <kbd>Shift</kbd>-<kbd>Command</kbd>-<kbd>Z</kbd> | Redo |
 | <kbd>Ctrl</kbd>-<kbd>X</kbd> | <kbd>Command</kbd>-<kbd>X</kbd> | Cut |
 | <kbd>Ctrl</kbd>-<kbd>C</kbd> | <kbd>Command</kbd>-<kbd>C</kbd> | Copy |
 | <kbd>Ctrl</kbd>-<kbd>V</kbd> | <kbd>Command</kbd>-<kbd>V</kbd> | Paste |
