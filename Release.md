@@ -1,4 +1,4 @@
-We use [electron-builder](http://goo-gl.me/JGWIs)
+We use [electron-builder](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
 
  to package and distribute the application. Which makes really easy doing that.
 
